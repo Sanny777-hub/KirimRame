@@ -1,0 +1,1 @@
+{"dependencies":{"@stellar/stellar-sdk":"^13.3.0"},"description":"One-transaction family remittance splitter on Stellar testnet","license":"MIT","name":"kirimrame-stellar","scripts":{"demo":"node src/split.js","test":"node --test test/*.test.js"},"type":"module","version":"1.0.0"}
